@@ -29,6 +29,7 @@ se obtiene:
     "parentesco": "Cónyuge",
     "familiar": "b3h2s93ZjoamF7vsh"
   },
+
 (...)
 ```
 O para obtener un bebe en concreto:
