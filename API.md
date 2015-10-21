@@ -1,6 +1,6 @@
 Consulta de todos los bebes y por id:
 
-`curl -X GET http://localhost:3000/api/find/bebes | head 40`
+`curl -X GET http://localhost:3000/api/find/bebes`
 
 se obtiene: 
 
