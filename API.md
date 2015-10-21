@@ -1,5 +1,3 @@
-# API
-
 Obtener una persona (usuario) por su id:
 
 `curl -X GET http://localhost:3000/api/find/person/tMBL9Mg8doBixsT7P`
