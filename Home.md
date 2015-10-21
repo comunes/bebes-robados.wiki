@@ -70,11 +70,18 @@ Resultado:
 (...)
 ```
 
-Otros comandos:
+Consulta de todos los bebes y por id:
 
 ```bash
 curl -X GET http://localhost:3000/api/find/bebes
 curl -X GET http://localhost:3000/api/find/bebe/wSqJwTnKgs3aTq8WS
+```
+
+El campo `familiar` en `bebes` enlaza con las personas.
+
+Otros (provincias, etc): 
+
+```bash
 curl -X GET http://localhost:3000/api/find/provincias
 curl -X GET http://localhost:3000/api/find/provincia/50
 curl -X GET http://localhost:3000/api/find/municipios
